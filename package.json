@@ -76,7 +76,7 @@
     "zod": "^4.3.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.11",
     "@types/node": "^26.1.1",
     "@types/pg": "^8.11.0",
     "@vitest/coverage-v8": "^4.0.0",
@@ -88,12 +88,12 @@
   },
   "overrides": {
     "typedoc": {
-      "minimatch": "^11.0.10"
+      "minimatch": "^11.0.21"
     },
     "gaxios": "^7.3.1",
     "esbuild": "^0.28.2",
-    "form-data": "^4.0.6",
+    "form-data": "^4.0.7",
     "protobufjs": "^7.6.6",
-    "vite": "^8.4.1"
+    "vite": "^8.4.5"
   }
 }
