@@ -98,7 +98,7 @@ jobs:
       - name: Install Helm
         uses: azure/setup-helm@1a275c3b69536ee54be43f2070a358922e12c8d4 # v4
         with:
-          version: v3.22.1
+          version: v3.22.2
 
       - name: Helm lint chart
         run: helm lint chart
@@ -194,7 +194,7 @@ jobs:
       # a zero account id, placeholder token, or account-less ARN that only
       # appears after templating.
       - name: Assert no unfilled sentinels in rendered output
-        uses: nanohype/nanohype/.github/actions/render-assert@3ff92f1fb597aead7a0a67248fb9ebbdbcff2f8a # main
+        uses: nanohype/nanohype/.github/actions/render-assert@9b64abc4af817429cd412c415f77f915ee21965d # main
         with:
           manifests: rendered
 
@@ -387,7 +387,7 @@ jobs:
       # install and upgrade runs, so it is worth a real database rather than a
       # smoke test against a stub.
       postgres:
-        image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+        image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
         env:
           POSTGRES_PASSWORD: ci
           POSTGRES_DB: digest_pipeline_ci
@@ -448,7 +448,7 @@ jobs:
     # wins) has no meaning without a real transaction.
     services:
       postgres:
-        image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+        image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
         env:
           POSTGRES_PASSWORD: ci
           POSTGRES_DB: digest_pipeline_ci
